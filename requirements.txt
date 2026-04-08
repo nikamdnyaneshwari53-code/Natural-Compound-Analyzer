@@ -1,5 +1,4 @@
-Streamlit
- base64
-pubchem
-chembl
- requests
+streamlit
+pubchempy
+chembl_webresource_client
+requests
